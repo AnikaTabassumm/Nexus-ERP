@@ -77,9 +77,3 @@ cd backend
 python manage.py test
 ```
 
-## Important security notes
-- Never commit `.env`, API keys, passwords, database dumps or real customer data.
-- `DEBUG=False`, strong `SECRET_KEY`, HTTPS, secure cookie settings, allowed hosts and database backups are mandatory before deployment.
-- Add rate limiting, email verification, password reset, object-level permission tests, observability and a formal threat model before production.
-- Use migrations committed to source control. Do not edit production database tables manually.
-- Celery tasks in this MVP log/record work; configure a real email provider before claiming emails are delivered.
